@@ -11,14 +11,20 @@
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
+// instead of using numeric font weights like font-[800], import and use the font with that weight like font-[plusBold]
 <body class="font-[plus] bg-[#131619]">
+    // don't use px or % sizes. use standard tailwind spacing classes instead.
+    // for example, instead of mt-[12px], use mt-3.
+    // instead of h-[17.5%], use h-1/5.
+    // instead of gap-[42px], use gap-11.
     <div class="flex flex-col justify-between gap-[42px] px-[1.5%] mt-[12px] mb-[55px]">
-
-        <div
-            class="w-full h-20 flex justify-between items-center bg-[#0D0F10] border-b-[1px] border-[#131619] rounded-[20px] px-[3.3%]">
+        // instead of rounded-[20px], use rounded-xl or rounded-2xl.
+        <div class="w-full h-20 flex justify-between items-center bg-[#0D0F10] border-b-[1px] border-[#131619] rounded-[20px] px-[3.3%]">
             <div class="w-[161px] h-[32px] flex justify-between items-center">
                 <img src="./Logomark.png" class="size-[32px] drop-shadow-[0_1px_3px_#1018280F]">
                 <div class="w-[119px] h-[6px] flex justify-center items-center">
+                    // don't use custom hex colors if they already exist in tailwind color palette.
+                    // for example, instead of text-[#FFFFFF], use text-white.
                     <p class="text-[#FFFFFF] font-[700] text-[24px]">CarePulse</p>
                 </div>
             </div>
@@ -80,6 +86,7 @@
                 <div class="w-[86px] h-[40px] flex justify-between items-center">
                     <img src="./Icon2.png" class="size-[32px]">
                     <div class="h-[40px]">
+                        // instead of text-[32px], use text-3xl.
                         <p class="text-[#FFFFFF] font-[700] text-[32px]">56</p>
                     </div>
                 </div>
@@ -138,6 +145,7 @@
                                 <p class="text-[#E8E9E9] font-[600] text-[14px]">Drew Cano</p>
                             </div>
                         </div>
+                        // no need for the arbitrary [1px] if you just want a 1px bottom border.
                         <div
                             class="w-full h-[17.5%] flex items-center gap-[4%] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
                             <div
@@ -152,6 +160,7 @@
                     <div class="w-[21%] h-full">
                         <div
                             class="w-full h-[12.5%] bg-[#0D0F10] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%] py-[6.5%]">
+                            // instead of font-[500], use font-medium.
                             <p class="text-[#CDCECF] font-[500] text-[12px]">Date</p>
                         </div>
                         <div
