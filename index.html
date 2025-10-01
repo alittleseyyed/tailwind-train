@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- comment -->
 <html lang="en">
 
 <head>
@@ -11,337 +12,336 @@
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-// instead of using numeric font weights like font-[800], import and use the font with that weight like font-[plusBold]
+
 <body class="font-[plus] bg-[#131619]">
-    // don't use px or % sizes. use standard tailwind spacing classes instead.
-    // for example, instead of mt-[12px], use mt-3.
-    // instead of h-[17.5%], use h-1/5.
-    // instead of gap-[42px], use gap-11.
-    <div class="flex flex-col justify-between gap-[42px] px-[1.5%] mt-[12px] mb-[55px]">
-        // instead of rounded-[20px], use rounded-xl or rounded-2xl.
-        <div class="w-full h-20 flex justify-between items-center bg-[#0D0F10] border-b-[1px] border-[#131619] rounded-[20px] px-[3.3%]">
-            <div class="w-[161px] h-[32px] flex justify-between items-center">
-                <img src="./Logomark.png" class="size-[32px] drop-shadow-[0_1px_3px_#1018280F]">
-                <div class="w-[119px] h-[6px] flex justify-center items-center">
-                    // don't use custom hex colors if they already exist in tailwind color palette.
-                    // for example, instead of text-[#FFFFFF], use text-white.
-                    <p class="text-[#FFFFFF] font-[700] text-[24px]">CarePulse</p>
+
+    <div class="flex flex-col justify-between gap-10 px-[1.5%] mt-3 mb-14">
+        
+
+        <div
+            class="w-full h-20 flex justify-between items-center bg-[#0D0F10] border-b border-[#131619] rounded-[20px] px-[3.3%]">
+            <div class="w-40 h-8 flex justify-between items-center">
+                <img src="./Logomark.png" class="size-8 drop-shadow-[0_1px_3px_#1018280F]">
+                <div class="w-30 h-auto flex justify-center items-center">
+                    <p class="text-white font-bold text-2xl">CarePulse</p>
                 </div>
             </div>
-            <div class="w-[91px] h-[32px] flex justify-between items-center">
-                <img src="./Avatar.png" class="size-[32px] rounded-[22px]">
-                <div class="w-[51px] h-[24px]">
-                    <p class="text-[#FFFFFF] font-[600] text[16px]">Admin</p>
+            <div class="w-24 h-8 flex justify-between items-center">
+                <img src="./Avatar.png" class="size-8 rounded-full">
+                <div class="w-13 h-6">
+                    <p class="text-white font-semibold text-base">Admin</p>
                 </div>
             </div>
         </div>
 
 
-        <div class="w-full h-[80px] flex flex-col justify-center px-[3%] gap-[12px]">
-            <div class="h-[44px]">
-                <p class="text-[#FFFFFF] font-[700] text-[36px]">Welcome, Admin</p>
+        <div class="w-full h-20 flex flex-col justify-center px-[3%] gap-3">
+            <div class="h-11">
+                <p class="text-white font-bold text-4xl">Welcome, Admin</p>
             </div>
-            <div class="h-[24px]">
-                <p class="text-[#ABB8C4] font-[500] text-[16px]">Start day with managing new appointments</p>
+            <div class="h-6">
+                <p class="text-[#ABB8C4] font-medium text-base">Start day with managing new appointments</p>
             </div>
         </div>
 
 
-        <div class="w-full h-[152px] flex justify-between gap-[2.8%] px-[3%]">
+        <div class="w-full h-40 flex justify-between gap-[2.8%] px-[3%]">
             <div
-                class="w-[30%] h-full flex flex-col justify-between relative bg-[linear-gradient(117.58deg,rgba(215,237,237,0.16)_-47.79%,rgba(204,235,235,0)_100%)] py-[2%] px-[2%] border-t-[1px] border-[#FFFFFF14] rounded-[12px] overflow-hidden">
+                class="w-1/3 h-full flex flex-col justify-between relative bg-[linear-gradient(117.58deg,rgba(215,237,237,0.16)_-47.79%,rgba(204,235,235,0)_100%)] py-[2%] px-[2%] border-t border-[#FFFFFF14] rounded-xl overflow-hidden">
                 <div
-                    class="w-[28%] h-[73%] absolute top-[57%] left-[3%] bg-[#FFD147] opacity-[20%] blur-[36px] backdrop-blur-[72px] -z-10">
+                    class="w-1/4 h-3/4 absolute top-[57%] left-[3%] bg-[#FFD147] opacity-[20%] blur-2xl backdrop-blur-3xl -z-10">
                 </div>
-                <div class="w-[86px] h-[40px] flex justify-between items-center">
-                    <img src="./Icon3.png" class="size-[32px]">
-                    <div class="h-[40px]">
-                        <p class="text-[#FFFFFF] font-[700] text-[32px]">94</p>
+                <div class="w-20 h-10 flex justify-between items-center">
+                    <img src="./Icon3.png" class="size-8">
+                    <div class="h-10">
+                        <p class="text-white font-bold text-3xl">94</p>
                     </div>
                 </div>
-                <div class="h-[24px]">
-                    <p class="text-[#FFFFFF] font-[700] text-[15px]">Total number of scheduled appointments</p>
+                <div class="h-6">
+                    <p class="text-white font-bold text-sm">Total number of scheduled appointments</p>
                 </div>
             </div>
             <div
-                class="w-[30%] h-full flex flex-col justify-between relative bg-[linear-gradient(117.58deg,rgba(215,237,237,0.16)_-47.79%,rgba(204,235,235,0)_100%)] py-[2%] px-[2%] border-t-[1px] border-[#FFFFFF14] rounded-[12px] overflow-hidden">
+                class="w-1/3 h-full flex flex-col justify-between relative bg-[linear-gradient(117.58deg,rgba(215,237,237,0.16)_-47.79%,rgba(204,235,235,0)_100%)] py-[2%] px-[2%] border-t border-[#FFFFFF14] rounded-xl overflow-hidden">
                 <div
-                    class="w-[28%] h-[73%] absolute top-[57%] left-[3%] bg-[#79B5EC] opacity-[20%] blur-[36px] backdrop-blur-[72px] -z-10">
+                    class="w-1/4 h-3/4 absolute top-[57%] left-[3%] bg-[#79B5EC] opacity-[20%] blur-2xl backdrop-blur-3xl -z-10">
                 </div>
-                <div class="w-[86px] h-[40px] flex justify-between items-center">
-                    <img src="./Icon.png" class="size-[32px]">
-                    <div class="h-[40px]">
-                        <p class="text-[#FFFFFF] font-[700] text-[32px]">32</p>
+                <div class="w-20 h-10 flex justify-between items-center">
+                    <img src="./Icon.png" class="size-8">
+                    <div class="h-10">
+                        <p class="text-white font-bold text-3xl">32</p>
                     </div>
                 </div>
-                <div class="h-[24px]">
-                    <p class="text-[#FFFFFF] font-[700] text-[15px]">Total number of pending appointments</p>
+                <div class="h-6">
+                    <p class="text-white font-bold text-sm">Total number of pending appointments</p>
                 </div>
             </div>
             <div
-                class="w-[30%] h-full flex flex-col justify-between relative bg-[linear-gradient(117.58deg,rgba(215,237,237,0.16)_-47.79%,rgba(204,235,235,0)_100%)] py-[2%] px-[2%] border-t-[1px] border-[#FFFFFF14] rounded-[12px] overflow-hidden">
+                class="w-1/3 h-full flex flex-col justify-between relative bg-[linear-gradient(117.58deg,rgba(215,237,237,0.16)_-47.79%,rgba(204,235,235,0)_100%)] py-[2%] px-[2%] border-t border-[#FFFFFF14] rounded-xl overflow-hidden">
                 <div
-                    class="w-[28%] h-[73%] absolute top-[57%] left-[3%] bg-[#F37877] opacity-[20%] blur-[36px] backdrop-blur-[72px] -z-10">
+                    class="w-1/4 h-3/4 absolute top-[57%] left-[3%] bg-[#F37877] opacity-[20%] blur-2xl backdrop-blur-3xl -z-10">
                 </div>
-                <div class="w-[86px] h-[40px] flex justify-between items-center">
-                    <img src="./Icon2.png" class="size-[32px]">
-                    <div class="h-[40px]">
-                        // instead of text-[32px], use text-3xl.
-                        <p class="text-[#FFFFFF] font-[700] text-[32px]">56</p>
+                <div class="w-20 h-10 flex justify-between items-center">
+                    <img src="./Icon2.png" class="size-8">
+                    <div class="h-10">
+                        <p class="text-white font-bold text-3xl">56</p>
                     </div>
                 </div>
-                <div class="h-[24px]">
-                    <p class="text-[#FFFFFF] font-[700] text-[15px]">Total number of cancelled appointments</p>
+                <div class="h-6">
+                    <p class="text-white font-bold text-sm">Total number of cancelled appointments</p>
                 </div>
             </div>
         </div>
 
 
         <div class="w-full h-[519px] py-[1.5%] px-[3%]">
-            <div class="w-full h-full border-solid border-[1px] border-[#1A1D21] rounded-[12px] overflow-hidden">
+            <div class="w-full h-120 border border-[#1A1D21] rounded-xl overflow-hidden">
                 <div class="w-full h-[414px] flex">
                     <div class="w-[21%] h-full">
                         <div
-                            class="w-full h-[12.5%] bg-[#0D0F10] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%] py-[6.5%]">
-                            <p class="text-[#CDCECF] font-[500] text-[12px]">Patient</p>
+                            class="w-full bg-[#0D0F10] border-b border-b-[#1A1D21] px-[8.5%] py-[6.5%]">
+                            <p class="text-[#CDCECF] font-medium text-xs">Patient</p>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center gap-[4%] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
+                            class="w-full h-[17.5%] flex items-center gap-[4%] border-b-[#1A1D21] px-[8.5%]">
                             <div
-                                class="size-[32px] flex justify-center items-center bg-[#B6F09C] border-none rounded-[200px]">
-                                <p class="text-center text-[#0D0F10] font-[500] text-[14px]">PB</p>
+                                class="size-8 flex justify-center items-center bg-[#B6F09C] border-none rounded-full">
+                                <p class="text-center text-[#0D0F10] font-medium text-sm">PB</p>
                             </div>
                             <div class="h-[20px]">
-                                <p class="text-[#E8E9E9] font-[600] text-[14px]">Phoenix Baker</p>
-                            </div>
-                        </div>
-                        <div
-                            class="w-full h-[17.5%] flex items-center gap-[4%] bg-[#1C2023] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
-                            <div
-                                class="size-[32px] flex justify-center items-center bg-[#9CC8F0] border-none rounded-[200px]">
-                                <p class="text-center text-[#0D0F10] font-[500] text-[14px]">CW</p>
-                            </div>
-                            <div class="h-[20px]">
-                                <p class="text-[#E8E9E9] font-[600] text-[14px]">Candice Wu</p>
+                                <p class="text-[#E8E9E9] font-semibold text-sm">Phoenix Baker</p>
                             </div>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center gap-[4%] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
+                            class="w-full h-[17.5%] flex items-center gap-[4%] bg-[#1C2023] border-b border-b-[#1A1D21] px-[8.5%]">
                             <div
-                                class="size-[32px] flex justify-center items-center bg-[#9CC8F0] border-none rounded-[200px]">
-                                <p class="text-center text-[#0D0F10] font-[500] text-[14px]">LS</p>
+                                class="size-8 flex justify-center items-center bg-[#9CC8F0] border-none rounded-full">
+                                <p class="text-center text-[#0D0F10] font-medium text-sm">CW</p>
                             </div>
                             <div class="h-[20px]">
-                                <p class="text-[#E8E9E9] font-[600] text-[14px]">Lana Steiner</p>
+                                <p class="text-[#E8E9E9] font-semibold text-sm">Candice Wu</p>
                             </div>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center gap-[4%] bg-[#1C2023] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
+                            class="w-full h-[17.5%] flex items-center gap-[4%] border-b border-b-[#1A1D21] px-[8.5%]">
                             <div
-                                class="size-[32px] flex justify-center items-center bg-[#B6F09C] border-none rounded-[200px]">
-                                <p class="text-center text-[#0D0F10] font-[500] text-[14px]">DC</p>
+                                class="size-8 flex justify-center items-center bg-[#9CC8F0] border-none rounded-full">
+                                <p class="text-center text-[#0D0F10] font-medium text-sm">LS</p>
                             </div>
                             <div class="h-[20px]">
-                                <p class="text-[#E8E9E9] font-[600] text-[14px]">Drew Cano</p>
+                                <p class="text-[#E8E9E9] font-semibold text-sm">Lana Steiner</p>
                             </div>
                         </div>
-                        // no need for the arbitrary [1px] if you just want a 1px bottom border.
                         <div
-                            class="w-full h-[17.5%] flex items-center gap-[4%] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
+                            class="w-full h-[17.5%] flex items-center gap-[4%] bg-[#1C2023] border-b border-b-[#1A1D21] px-[8.5%]">
                             <div
-                                class="size-[32px] flex justify-center items-center bg-[#D59CF0] border-none rounded-[200px]">
-                                <p class="text-center text-[#0D0F10] font-[500] text-[14px]">NC</p>
+                                class="size-8 flex justify-center items-center bg-[#B6F09C] border-none rounded-full">
+                                <p class="text-center text-[#0D0F10] font-medium text-sm">DC</p>
                             </div>
                             <div class="h-[20px]">
-                                <p class="text-[#E8E9E9] font-[600] text-[14px]">Natali Craig</p>
+                                <p class="text-[#E8E9E9] font-semibold text-sm">Drew Cano</p>
+                            </div>
+                        </div>
+                        <div
+                            class="w-full h-[17.5%] flex items-center gap-[4%] px-[8.5%]">
+                            <div
+                                class="size-8 flex justify-center items-center bg-[#D59CF0] border-none rounded-full">
+                                <p class="text-center text-[#0D0F10] font-medium text-sm">NC</p>
+                            </div>
+                            <div class="h-[20px]">
+                                <p class="text-[#E8E9E9] font-semibold text-sm">Natali Craig</p>
                             </div>
                         </div>
                     </div>
                     <div class="w-[21%] h-full">
                         <div
-                            class="w-full h-[12.5%] bg-[#0D0F10] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%] py-[6.5%]">
-                            // instead of font-[500], use font-medium.
-                            <p class="text-[#CDCECF] font-[500] text-[12px]">Date</p>
+                            class="w-full bg-[#0D0F10] border-b border-b-[#1A1D21] px-[8.5%] py-[6.5%]">
+                            <p class="text-[#CDCECF] font-medium text-xs">Date</p>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
+                            class="w-full h-[17.5%] flex items-center border-b border-b-[#1A1D21] px-[8.5%]">
                             <div class="h-[20px]">
-                                <p class="text-[#E8E9E9] font-[400] text-[14px]">Jan 4, 2022</p>
+                                <p class="text-[#E8E9E9] font-normal text-sm">Jan 4, 2022</p>
                             </div>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center bg-[#1C2023] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
+                            class="w-full h-[17.5%] flex items-center bg-[#1C2023] border-b border-b-[#1A1D21] px-[8.5%]">
                             <div class="h-[20px]">
-                                <p class="text-[#E8E9E9] font-[400] text-[14px]">Jan 2, 2022</p>
+                                <p class="text-[#E8E9E9] font-normal text-sm">Jan 2, 2022</p>
                             </div>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
+                            class="w-full h-[17.5%] flex items-center border-b border-b-[#1A1D21] px-[8.5%]">
                             <div class="h-[20px]">
-                                <p class="text-[#E8E9E9] font-[400] text-[14px]">Jan 4, 2022</p>
+                                <p class="text-[#E8E9E9] font-normal text-sm">Jan 4, 2022</p>
                             </div>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center bg-[#1C2023] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
+                            class="w-full h-[17.5%] flex items-center bg-[#1C2023] border-b border-b-[#1A1D21] px-[8.5%]">
                             <div class="h-[20px]">
-                                <p class="text-[#E8E9E9] font-[400] text-[14px]">Jan 8, 2022</p>
+                                <p class="text-[#E8E9E9] font-normal text-sm">Jan 8, 2022</p>
                             </div>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
+                            class="w-full h-[17.5%] flex items-center px-[8.5%]">
                             <div class="h-[20px]">
-                                <p class="text-[#E8E9E9] font-[400] text-[14px]">Jan 6, 2022</p>
+                                <p class="text-[#E8E9E9] font-normal text-sm">Jan 6, 2022</p>
                             </div>
                         </div>
                     </div>
                     <div class="w-[21%] h-full">
                         <div
-                            class="w-full h-[12.5%] bg-[#0D0F10] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%] py-[6.5%]">
-                            <p class="text-[#CDCECF] font-[500] text-[12px]">Status</p>
+                            class="w-full bg-[#0D0F10] border-b border-b-[#1A1D21] px-[8.5%] py-[6.5%]">
+                            <p class="text-[#CDCECF] font-medium text-xs">Status</p>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
-                            <div class="w-[93px] h-[22px] flex items-center gap-[4px] bg-[#0D2A1F] border-none rounded-[16px] px-[6px]">
-                                <img src="./check.svg" class="size-[12px]">
+                            class="w-full h-[17.5%] flex items-center border-b border-b-[#1A1D21] px-[8.5%]">
+                            <div
+                                class="w-[93px] h-[22px] flex items-center gap-1 bg-[#0D2A1F] border-none rounded-[16px] px-1.5">
+                                <img src="./check.svg" class="size-3">
                                 <div class="h-[18px]">
-                                    <p class="text-[#24AE7C] font-[600] text-[12px]">Scheduled</p>
+                                    <p class="text-[#24AE7C] font-semibold text-xs">Scheduled</p>
                                 </div>
                             </div>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center bg-[#1C2023] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
-                            <div class="w-[93px] h-[22px] flex items-center gap-[4px] bg-[#0D2A1F] border-none rounded-[16px] px-[6px]">
-                                <img src="./hourglass-01.png" class="size-[12px]">
+                            class="w-full h-[17.5%] flex items-center bg-[#1C2023] border-b border-b-[#1A1D21] px-[8.5%]">
+                            <div
+                                class="w-[78px] h-[22px] flex items-center gap-1 bg-[#152432] border-none rounded-[16px] px-1.5">
+                                <img src="./hourglass-01.png" class="size-3">
                                 <div class="h-[18px]">
-                                    <p class="text-[#79B5EC] font-[600] text-[12px]">Pending</p>
+                                    <p class="text-[#79B5EC] font-semibold text-xs">Pending</p>
                                 </div>
                             </div>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
-                            <div class="w-[88px] h-[22px] flex items-center gap-[4px] bg-[#0D2A1F] border-none rounded-[16px] px-[6px]">
-                                <img src="./x.png" class="size-[12px]">
+                            class="w-full h-[17.5%] flex items-center border-b border-b-[#1A1D21] px-[8.5%]">
+                            <div
+                                class="w-[88px] h-[22px] flex items-center gap-1 bg-[#3E1716] border-none rounded-[16px] px-1.5">
+                                <img src="./x.png" class="size-3">
                                 <div class="h-[18px]">
-                                    <p class="text-[#F37877] font-[600] text-[12px]">Cancelled</p>
+                                    <p class="text-[#F37877] font-semibold text-xs">Cancelled</p>
                                 </div>
                             </div>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center bg-[#1C2023] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
-                            <div class="w-[93px] h-[22px] flex items-center gap-[4px] bg-[#0D2A1F] border-none rounded-[16px] px-[6px]">
-                                <img src="./check.svg" class="size-[12px]">
+                            class="w-full h-[17.5%] flex items-center bg-[#1C2023] border-b border-b-[#1A1D21] px-[8.5%]">
+                            <div
+                                class="w-[93px] h-[22px] flex items-center gap-1 bg-[#0D2A1F] border-none rounded-[16px] px-1.5">
+                                <img src="./check.svg" class="size-3">
                                 <div class="h-[18px]">
-                                    <p class="text-[#24AE7C] font-[600] text-[12px]">Scheduled</p>
+                                    <p class="text-[#24AE7C] font-semibold text-xs">Scheduled</p>
                                 </div>
                             </div>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
-                            <div class="w-[93px] h-[22px] flex items-center gap-[4px] bg-[#0D2A1F] border-none rounded-[16px] px-[6px]">
-                                <img src="./hourglass-01.png" class="size-[12px]">
+                            class="w-full h-[17.5%] flex items-center px-[8.5%]">
+                            <div
+                                class="w-[78px] h-[22px] flex items-center gap-1 bg-[#152432] border-none rounded-[16px] px-1.5">
+                                <img src="./hourglass-01.png" class="size-3">
                                 <div class="h-[18px]">
-                                    <p class="text-[#79B5EC] font-[600] text-[12px]">Pending</p>
+                                    <p class="text-[#79B5EC] font-semibold text-xs">Pending</p>
                                 </div>
                             </div>
                         </div>
                     </div>
                     <div class="w-[21%] h-full">
                         <div
-                            class="w-full h-[12.5%] bg-[#0D0F10] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%] py-[6.5%]">
-                            <p class="text-[#CDCECF] font-[500] text-[12px]">Doctor</p>
+                            class="w-full bg-[#0D0F10] border-b border-b-[#1A1D21] px-[8.5%] py-[6.5%]">
+                            <p class="text-[#CDCECF] font-medium text-xs">Doctor</p>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center gap-[12px] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
-                            <img src="./Avatard.png" class="size-[32px] rounded-[200px]">
+                            class="w-full h-[17.5%] flex items-center gap-3 border-b border-b-[#1A1D21] px-[8.5%]">
+                            <img src="./Avatard.png" class="size-8 rounded-full">
                             <div class="h-[20px]">
-                                <p class="text-[#E8E9E9] font-[600] text-[14px]">Dr. Alex Ramirez</p>
+                                <p class="text-[#E8E9E9] font-semibold text-sm">Dr. Alex Ramirez</p>
                             </div>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center gap-[12px] bg-[#1C2023] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
-                            <img src="./Avatard1.png" class="size-[32px] rounded-[200px]">
+                            class="w-full h-[17.5%] flex items-center gap-3 bg-[#1C2023] border-b border-b-[#1A1D21] px-[8.5%]">
+                            <img src="./Avatard1.png" class="size-8 rounded-full">
                             <div class="h-[20px]">
-                                <p class="text-[#E8E9E9] font-[600] text-[14px]">Dr. Michael May</p>
+                                <p class="text-[#E8E9E9] font-semibold text-sm">Dr. Michael May</p>
                             </div>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center gap-[12px] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
-                            <img src="./Avatard2.png" class="size-[32px] rounded-[200px]">
+                            class="w-full h-[17.5%] flex items-center gap-3 border-b border-b-[#1A1D21] px-[8.5%]">
+                            <img src="./Avatard2.png" class="size-8 rounded-full">
                             <div class="h-[20px]">
-                                <p class="text-[#E8E9E9] font-[600] text-[14px]">Dr. Jasmine Lee</p>
+                                <p class="text-[#E8E9E9] font-semibold text-sm">Dr. Jasmine Lee</p>
                             </div>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center gap-[12px] bg-[#1C2023] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
-                            <img src="./Avatard3.png" class="size-[32px] rounded-[200px]">
+                            class="w-full h-[17.5%] flex items-center gap-3 bg-[#1C2023] border-b border-b-[#1A1D21] px-[8.5%]">
+                            <img src="./Avatard3.png" class="size-8 rounded-full">
                             <div class="h-[20px]">
-                                <p class="text-[#E8E9E9] font-[600] text-[14px]">Dr. Hardik Sharma</p>
+                                <p class="text-[#E8E9E9] font-semibold text-sm">Dr. Hardik Sharma</p>
                             </div>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center gap-[12px] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
-                            <img src="./Avatard4.png" class="size-[32px] rounded-[200px]">
+                            class="w-full h-[17.5%] flex items-center gap-3 px-[8.5%]">
+                            <img src="./Avatard4.png" class="size-8 rounded-full">
                             <div class="h-[20px]">
-                                <p class="text-[#E8E9E9] font-[600] text-[14px]">Dr Alyana Cruz</p>
+                                <p class="text-[#E8E9E9] font-semibold text-sm">Dr Alyana Cruz</p>
                             </div>
                         </div>
                     </div>
                     <div class="w-[16%] h-full">
                         <div
-                            class="w-full h-[12.5%] bg-[#0D0F10] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%] py-[6.5%]">
-                            <p class="text-[#CDCECF] font-[500] text-[12px]">Actions</p>
+                            class="w-full bg-[#0D0F10] border-b border-b-[#1A1D21] px-[12.9%] py-[8.5%]">
+                            <p class="text-[#CDCECF] font-medium text-xs">Actions</p>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center gap-[14px] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
+                            class="w-full h-[17.5%] flex items-center gap-3.5 border-b border-b-[#1A1D21] px-[8.5%]">
                             <div class="h-[20px]">
-                                <p class="text-[#24AE7C] font-[600] text-[14px]">Schedule</p>
+                                <p class="text-[#24AE7C] font-semibold text-sm">Schedule</p>
                             </div>
                             <div class="h-[20px]">
-                                <p class="text-[#FBECEC] font-[600] text-[14px]">Cancel</p>
-                            </div>
-                        </div>
-                        <div
-                            class="w-full h-[17.5%] flex items-center gap-[14px] bg-[#1C2023] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
-                            <div class="h-[20px]">
-                                <p class="text-[#24AE7C] font-[600] text-[14px]">Schedule</p>
-                            </div>
-                            <div class="h-[20px]">
-                                <p class="text-[#FBECEC] font-[600] text-[14px]">Cancel</p>
+                                <p class="text-[#FBECEC] font-semibold text-sm">Cancel</p>
                             </div>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center gap-[14px] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
+                            class="w-full h-[17.5%] flex items-center gap-3.5 bg-[#1C2023] border-b border-b-[#1A1D21] px-[8.5%]">
                             <div class="h-[20px]">
-                                <p class="text-[#24AE7C] font-[600] text-[14px]">Schedule</p>
+                                <p class="text-[#24AE7C] font-semibold text-sm">Schedule</p>
                             </div>
                             <div class="h-[20px]">
-                                <p class="text-[#FBECEC] font-[600] text-[14px]">Cancel</p>
-                            </div>
-                        </div>
-                        <div
-                            class="w-full h-[17.5%] flex items-center gap-[14px] bg-[#1C2023] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
-                            <div class="h-[20px]">
-                                <p class="text-[#24AE7C] font-[600] text-[14px]">Schedule</p>
-                            </div>
-                            <div class="h-[20px]">
-                                <p class="text-[#FBECEC] font-[600] text-[14px]">Cancel</p>
+                                <p class="text-[#FBECEC] font-semibold text-sm">Cancel</p>
                             </div>
                         </div>
                         <div
-                            class="w-full h-[17.5%] flex items-center gap-[14px] border-b-solid border-b-[1px] border-b-[#1A1D21] px-[8.5%]">
+                            class="w-full h-[17.5%] flex items-center gap-3.5 border-b border-b-[#1A1D21] px-[8.5%]">
                             <div class="h-[20px]">
-                                <p class="text-[#24AE7C] font-[600] text-[14px]">Schedule</p>
+                                <p class="text-[#24AE7C] font-semibold text-sm">Schedule</p>
                             </div>
                             <div class="h-[20px]">
-                                <p class="text-[#FBECEC] font-[600] text-[14px]">Cancel</p>
+                                <p class="text-[#FBECEC] font-semibold text-sm">Cancel</p>
+                            </div>
+                        </div>
+                        <div
+                            class="w-full h-[17.5%] flex items-center gap-3.5 bg-[#1C2023] border-b border-b-[#1A1D21] px-[8.5%]">
+                            <div class="h-[20px]">
+                                <p class="text-[#24AE7C] font-semibold text-sm">Schedule</p>
+                            </div>
+                            <div class="h-[20px]">
+                                <p class="text-[#FBECEC] font-semibold text-sm">Cancel</p>
+                            </div>
+                        </div>
+                        <div
+                            class="w-full h-[17.5%] flex items-center gap-3.5 px-[8.5%]">
+                            <div class="h-[20px]">
+                                <p class="text-[#24AE7C] font-semibold text-sm">Schedule</p>
+                            </div>
+                            <div class="h-[20px]">
+                                <p class="text-[#FBECEC] font-semibold text-sm">Cancel</p>
                             </div>
                         </div>
                     </div>
                 </div>
                 <div
-                    class="w-full h-[64px] flex justify-between items-center border-t-solid border-t-[1px] border-t-[#1A1D21] px-[1.5%] pt-[12px] pb-[16px]">
-                    <img src="./Button.png" class="size-[36px]">
-                    <img src="./Button1.png" class="size-[36px]">
+                    class="w-full h-16 flex justify-between items-center border-t border-t-[#1A1D21] px-[1.5%] pt-3 pb-4">
+                    <img src="./Button.png" class="size-9">
+                    <img src="./Button1.png" class="size-9">
                 </div>
             </div>
         </div>
